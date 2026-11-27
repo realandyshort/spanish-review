@@ -1,0 +1,112 @@
+{
+  "title": "Spanish Review, November 27: Family, Fruits and Vegetables, the Fair, and the Past",
+  "intro": "Welcome to your Spanish review for November twenty-seventh. There were no new lessons this week, so this whole episode is a review of older words. You'll hear the English, then a pause. Say the Spanish out loud, then listen to it twice. After that, a verb drill, a quick look back at last week, and a conversation that uses what you've learned. Let's start.",
+  "sections": [
+    {"name": "Family and people.", "items": [
+      ["nephew", "el sobrino"],
+      ["grandmother", "la abuela"],
+      ["girlfriend", "la novia"],
+      ["We met. For the first time.", "Nosotros nos conocimos."],
+      ["picky", "quisquilloso"],
+      ["conceited. A show-off.", "presumido"]
+    ]},
+    {"name": "Fruits.", "items": [
+      ["apple", "la manzana"],
+      ["strawberry", "la fresa"],
+      ["watermelon", "la sandía"],
+      ["grapes", "las uvas"]
+    ]},
+    {"name": "Vegetables.", "items": [
+      ["onion", "la cebolla"],
+      ["carrot", "la zanahoria"],
+      ["garlic", "el ajo"],
+      ["mushroom", "el champiñón"],
+      ["corn. There are two ways to say it.", "el maíz. O, el elote."]
+    ]},
+    {"name": "Fun and fear.", "items": [
+      ["Ferris wheel", "la rueda de la fortuna"],
+      ["amusement rides", "los juegos mecánicos"],
+      ["to scream", "gritar"],
+      ["speed", "la velocidad"],
+      ["scuba diving", "el buceo"],
+      ["deep", "profundo"]
+    ]},
+    {"name": "Jobs.", "items": [
+      ["accountant. For a man, then for a woman.", "el contador. la contadora."],
+      ["to teach", "enseñar"],
+      ["I was an actor for two years.", "Fui actor por dos años."]
+    ]},
+    {"name": "Handy phrases.", "items": [
+      ["please. The casual way.", "porfa"],
+      ["Gross!", "¡Guácala!"],
+      ["Leave me alone.", "Déjame en paz."],
+      ["to waste time", "perder tiempo"],
+      ["What happened?", "¿Qué pasó?"],
+      ["It depends on traffic.", "Depende del tráfico."]
+    ]},
+    {"name": "Grammar. Two kinds of past. One for how things were, and one for what happened once.", "items": [
+      ["I was fifteen. How things were.", "Yo tenía quince años."],
+      ["I was asleep.", "Yo estaba dormido."],
+      ["I drove. It happened once.", "Manejé."],
+      ["Did you drive?", "¿Manejaste?"]
+    ]}
+  ],
+  "drills": [
+    {"name": "Verb drill. Tener, to have. The past for how things used to be.", "items": [
+      ["I used to have", "yo tenía"],
+      ["you used to have", "tú tenías"],
+      ["he used to have", "él tenía"],
+      ["we used to have", "nosotros teníamos"],
+      ["they used to have", "ellos tenían"]
+    ]},
+    {"name": "Dormirse, to fall asleep. Past tense.", "items": [
+      ["I fell asleep", "yo me dormí"],
+      ["you fell asleep", "tú te dormiste"],
+      ["he fell asleep", "él se durmió"],
+      ["we fell asleep", "nosotros nos dormimos"],
+      ["they fell asleep", "ellos se durmieron"]
+    ]},
+    {"name": "Gritar, to scream. Present tense.", "items": [
+      ["I scream", "yo grito"],
+      ["you scream", "tú gritas"],
+      ["he screams", "él grita"],
+      ["we scream", "nosotros gritamos"],
+      ["they scream", "ellos gritan"]
+    ]}
+  ],
+  "recap": {"name": "Now a quick look back at last week's words.", "items": [
+    ["wedding", "la boda"],
+    ["to save money", "ahorrar dinero"],
+    ["The keys? I have them.", "¿Las llaves? Las tengo."]
+  ]},
+  "conversation": {
+    "intro": "Now, a conversation. Sofía and Diego are at a fair, with a market next door. First you'll hear it slowly, with English after each line.",
+    "lines": [
+      ["A", "¡Diego! Llegaste tarde. ¿Qué pasó?", "Diego! You got here late. What happened?"],
+      ["B", "Manejé una hora. Siempre depende del tráfico.", "I drove for an hour. It always depends on traffic."],
+      ["A", "No importa. ¿Viniste solo?", "It doesn't matter. Did you come alone?"],
+      ["B", "No, vine con mi sobrino y mi sobrina. Están con mi abuela.", "No, I came with my nephew and my niece. They're with my grandmother."],
+      ["A", "¿Y tu novia?", "And your girlfriend?"],
+      ["B", "Hoy trabaja. Es contadora, y está muy ocupada.", "She's working today. She's an accountant, and she's very busy."],
+      ["A", "Mira, la rueda de la fortuna. ¿Vamos?", "Look, the Ferris wheel. Shall we go?"],
+      ["B", "No, gracias. Tengo miedo a las alturas.", "No, thanks. I'm afraid of heights."],
+      ["A", "¿En serio? ¡Pero a ti te gusta el buceo!", "Seriously? But you like scuba diving!"],
+      ["B", "Sí, pero el mar es profundo, no alto.", "Yes, but the sea is deep, not high."],
+      ["A", "Porfa, Diego. No vamos a perder tiempo.", "Please, Diego. We're not going to waste time."],
+      ["B", "Está bien. Pero voy a gritar mucho.", "All right. But I'm going to scream a lot."],
+      ["A", "Cuando yo tenía quince años, gritaba en todos los juegos mecánicos.", "When I was fifteen, I used to scream on all the rides."],
+      ["B", "¿Y ahora?", "And now?"],
+      ["A", "Ahora me gusta la velocidad.", "Now I like speed."],
+      ["B", "Después quiero ir al mercado. Necesito fruta.", "Afterward I want to go to the market. I need fruit."],
+      ["A", "¿Qué vas a comprar?", "What are you going to buy?"],
+      ["B", "Fresas, uvas y una sandía. Y zanahorias para Papa.", "Strawberries, grapes, and a watermelon. And carrots for Papa."],
+      ["A", "¿A Papa le gustan las zanahorias?", "Does Papa like carrots?"],
+      ["B", "Sí, mucho. Pero la cebolla y el ajo, no. Son malos para los perros.", "Yes, a lot. But onion and garlic, no. They're bad for dogs."],
+      ["A", "Yo voy a comprar champiñones y un elote.", "I'm going to buy mushrooms and an ear of corn."],
+      ["B", "¡Guácala! No me gustan los champiñones.", "Gross! I don't like mushrooms."],
+      ["A", "Eres muy quisquilloso con la comida.", "You're very picky about food."],
+      ["B", "Déjame en paz. Vamos a la rueda de la fortuna.", "Leave me alone. Let's go to the Ferris wheel."]
+    ]
+  },
+  "outro": "That's it for this week. Nice work. Hasta la próxima."
+}
