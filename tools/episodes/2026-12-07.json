@@ -1,0 +1,115 @@
+{
+  "title": "Spanish Review, December 7: Days and Dates, How Often, the Table, Surgery, and Big Numbers",
+  "intro": "Welcome to your Spanish review for December seventh. There were no new lessons this week, so this whole episode is a review of older words. You'll hear the English, then a pause. Say the Spanish out loud, then listen to it twice. After that, a verb drill, a quick look back at an earlier lesson, and a conversation that uses what you've learned. Let's start.",
+  "sections": [
+    {"name": "Days and dates.", "items": [
+      ["the weekend", "el fin de semana"],
+      ["last week", "la semana pasada"],
+      ["next week", "la próxima semana"],
+      ["birthday", "el cumpleaños"],
+      ["the end of the month", "el fin del mes"]
+    ]},
+    {"name": "How often.", "items": [
+      ["almost always", "casi siempre"],
+      ["often", "a menudo"],
+      ["sometimes", "a veces"],
+      ["from time to time", "de vez en cuando"],
+      ["almost never", "casi nunca"]
+    ]},
+    {"name": "At the table.", "items": [
+      ["fork", "el tenedor"],
+      ["knife", "el cuchillo"],
+      ["spoon", "la cuchara"],
+      ["napkin", "la servilleta"],
+      ["the check. At a restaurant.", "la cuenta"]
+    ]},
+    {"name": "Tastes.", "items": [
+      ["spicy", "picante"],
+      ["sweet", "dulce"],
+      ["salty", "salado"]
+    ]},
+    {"name": "Surgery and recovery.", "items": [
+      ["surgery", "la cirugía"],
+      ["recovery", "la recuperación"],
+      ["six weeks immobilized", "seis semanas inmovilizado"],
+      ["I'm having surgery on Friday.", "Voy a tener una cirugía el viernes."]
+    ]},
+    {"name": "The dog that got out.", "items": [
+      ["to escape", "escapar"],
+      ["I think a dog got out.", "Creo que un perro se salió."],
+      ["The door was open.", "La puerta estaba abierta."],
+      ["He never escaped.", "Nunca escapó."]
+    ]},
+    {"name": "Around the house.", "items": [
+      ["padlock", "el candado"],
+      ["I don't have pockets.", "No tengo bolsillos."]
+    ]},
+    {"name": "Grammar. Big numbers. One hundred has two forms, and one thousand never takes the word for one.", "items": [
+      ["one hundred people", "cien personas"],
+      ["one hundred twenty", "ciento veinte"],
+      ["one thousand. Just one word.", "mil"],
+      ["ten thousand", "diez mil"],
+      ["one million", "un millón"]
+    ]}
+  ],
+  "drills": [
+    {"name": "Verb drill. Perder, to lose. Past tense.", "items": [
+      ["I lost", "yo perdí"],
+      ["you lost", "tú perdiste"],
+      ["he lost", "él perdió"],
+      ["we lost", "nosotros perdimos"],
+      ["they lost", "ellos perdieron"]
+    ]},
+    {"name": "Conocer, to meet. Past tense.", "items": [
+      ["I met", "yo conocí"],
+      ["you met", "tú conociste"],
+      ["he met", "él conoció"],
+      ["we met", "nosotros conocimos"],
+      ["they met", "ellos conocieron"]
+    ]},
+    {"name": "Levantarse, to get up. Past tense.", "items": [
+      ["I got up", "yo me levanté"],
+      ["you got up", "tú te levantaste"],
+      ["he got up", "él se levantó"],
+      ["we got up", "nosotros nos levantamos"],
+      ["they got up", "ellos se levantaron"]
+    ]}
+  ],
+  "recap": {"name": "Now a quick look back at the breakfast, vet and clothes lesson.", "items": [
+    ["oatmeal", "la avena"],
+    ["T-shirt. The Mexican word.", "la playera"],
+    ["to blame someone", "echarle la culpa a alguien"]
+  ]},
+  "conversation": {
+    "intro": "Now, a conversation. Sofía and Diego are having lunch at a restaurant. First you'll hear it slowly, with English after each line.",
+    "lines": [
+      ["A", "Hola, Diego. ¿Cómo estuvo tu fin de semana?", "Hi, Diego. How was your weekend?"],
+      ["B", "Más o menos. La semana pasada perdí a mi perro.", "So-so. Last week I lost my dog."],
+      ["A", "¿En serio? ¿Qué pasó?", "Seriously? What happened?"],
+      ["B", "La puerta estaba abierta, y Papa se salió.", "The door was open, and Papa got out."],
+      ["A", "¡Pero Papa casi nunca escapa!", "But Papa almost never escapes!"],
+      ["B", "Nunca. Pero mi vecino lo encontró en el jardín.", "Never. But my neighbor found him in the yard."],
+      ["A", "Qué bueno. ¿Y ahora?", "That's good. And now?"],
+      ["B", "Ahora la puerta tiene un candado.", "Now the door has a padlock."],
+      ["A", "Mira, no tengo tenedor ni servilleta.", "Look, I don't have a fork or a napkin."],
+      ["B", "Y yo no tengo cuchara. Voy a llamar al mesero.", "And I don't have a spoon. I'm going to call the waiter."],
+      ["A", "¿Qué vas a pedir?", "What are you going to order?"],
+      ["B", "Los tacos. Pero no muy picantes.", "The tacos. But not very spicy."],
+      ["A", "A mí me gusta la comida picante. La como a menudo.", "I like spicy food. I eat it often."],
+      ["B", "Yo, de vez en cuando. Prefiero algo dulce.", "Me, from time to time. I prefer something sweet."],
+      ["A", "Oye, ¿cuándo es tu cirugía?", "Hey, when is your surgery?"],
+      ["B", "Voy a tener la cirugía el viernes.", "I'm having the surgery on Friday."],
+      ["A", "¿Y la recuperación?", "And the recovery?"],
+      ["B", "Seis semanas inmovilizado. No voy a manejar.", "Six weeks immobilized. I'm not going to drive."],
+      ["A", "¡Seis semanas! ¿Y tu cumpleaños? Es a fin de mes, ¿no?", "Six weeks! And your birthday? It's at the end of the month, right?"],
+      ["B", "Sí. Voy a estar en casa, con Papa.", "Yes. I'm going to be at home, with Papa."],
+      ["A", "Entonces la próxima semana yo te llevo comida.", "Then next week I'll bring you food."],
+      ["B", "Gracias. Casi siempre cocino yo, pero ahora no puedo.", "Thanks. I almost always cook, but now I can't."],
+      ["A", "¿Cuánto cuesta la cirugía?", "How much does the surgery cost?"],
+      ["B", "Mucho. Más de diez mil dólares.", "A lot. More than ten thousand dollars."],
+      ["A", "¡Diez mil! Entonces hoy yo pago la cuenta.", "Ten thousand! Then today I'll pay the check."],
+      ["B", "Gracias, Sofía. A veces eres muy amable.", "Thanks, Sofía. Sometimes you're very kind."]
+    ]
+  },
+  "outro": "That's it for this week. Nice work. Hasta la próxima."
+}
