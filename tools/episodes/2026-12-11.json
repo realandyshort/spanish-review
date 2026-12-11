@@ -1,0 +1,150 @@
+{
+  "title": "Spanish Review, December 11: Telling Time, Months, Drinks, Ordering, Travel, the News, and Volcanoes",
+  "intro": "Welcome to your Spanish review for December eleventh. There were no new lessons this week, so this whole episode is a review of older words. You'll hear the English, then a pause. Say the Spanish out loud, then listen to it twice. After that, a verb drill, a quick look back at an earlier lesson, and a conversation that uses what you've learned. Let's start.",
+  "sections": [
+    {
+      "name": "Telling time.",
+      "items": [
+        ["What time is it?", "¿Qué hora es?"],
+        ["At what time?", "¿A qué hora?"],
+        ["It's one o'clock.", "Es la una."],
+        ["quarter to seven", "cuarto para las siete"],
+        ["the clock. Also a watch.", "el reloj"]
+      ]
+    },
+    {
+      "name": "Months and dates.",
+      "items": [
+        ["January", "enero"],
+        ["December", "diciembre"],
+        ["the date", "la fecha"],
+        ["the year", "el año"],
+        ["holiday. There are two ways to say it.", "el festivo. O, el día feriado."]
+      ]
+    },
+    {
+      "name": "Drinks.",
+      "items": [
+        ["sparkling water", "el agua con gas"],
+        ["juice", "el jugo"],
+        ["beer", "la cerveza"],
+        ["red wine", "el vino tinto"]
+      ]
+    },
+    {
+      "name": "Ordering and asking.",
+      "items": [
+        ["Can you bring a napkin, please?", "¿Puedes traer una servilleta, por favor?"],
+        ["What did you order?", "¿Qué pediste?"],
+        ["I ordered the spaghetti.", "Yo pedí el espagueti."],
+        ["Order us an appetizer.", "Pídenos un aperitivo."],
+        ["to split the bill", "dividir la cuenta"]
+      ]
+    },
+    {
+      "name": "Getting around on a trip.",
+      "items": [
+        ["Where is the bathroom?", "¿Dónde está el baño?"],
+        ["the airport", "el aeropuerto"],
+        ["backpack", "la mochila"],
+        ["to take photos", "tomar fotografías"]
+      ]
+    },
+    {
+      "name": "The news and elections.",
+      "items": [
+        ["the government", "el gobierno"],
+        ["the majority", "la mayoría"],
+        ["senator. A woman.", "la senadora"],
+        ["He was elected.", "Él fue elegido."]
+      ]
+    },
+    {
+      "name": "Volcanoes.",
+      "items": [
+        ["volcano", "el volcán"],
+        ["eruption", "la erupción"],
+        ["ashes", "las cenizas"],
+        ["safe. Out of danger.", "a salvo"]
+      ]
+    },
+    {
+      "name": "Grammar. Making things little. Add ito or ita to the end. Words that end in the letter e often take cito.",
+      "items": [
+        ["a little blanket", "una mantita"],
+        ["a little pizza", "una pizzita"],
+        ["a little dessert", "un postrecito"]
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Verb drill. Pedir, to order. Present tense.",
+      "items": [
+        ["I order", "yo pido"],
+        ["you order", "tú pides"],
+        ["he orders", "él pide"],
+        ["we order", "nosotros pedimos"],
+        ["they order", "ellos piden"]
+      ]
+    },
+    {
+      "name": "Traer, to bring. Present tense.",
+      "items": [
+        ["I bring", "yo traigo"],
+        ["you bring", "tú traes"],
+        ["he brings", "él trae"],
+        ["we bring", "nosotros traemos"],
+        ["they bring", "ellos traen"]
+      ]
+    },
+    {
+      "name": "Ir, to go. Past tense.",
+      "items": [
+        ["I went", "yo fui"],
+        ["you went", "tú fuiste"],
+        ["he went", "él fue"],
+        ["we went", "nosotros fuimos"],
+        ["they went", "ellos fueron"]
+      ]
+    }
+  ],
+  "recap": {
+    "name": "Now a quick look back at the Tijuana trip lesson.",
+    "items": [
+      ["dangerous", "peligroso"],
+      ["the problem. It ends in a, but it's masculine.", "el problema"],
+      ["to leave someone alone. To stop bothering them.", "dejar en paz"]
+    ]
+  },
+  "conversation": {
+    "intro": "Now, a conversation. Sofía and Diego are at a restaurant, talking about a trip. First you'll hear it slowly, with English after each line.",
+    "lines": [
+      ["A", "Hola, Diego. ¿Qué hora es?", "Hi, Diego. What time is it?"],
+      ["B", "Es cuarto para las siete. ¿Por qué?", "It's quarter to seven. Why?"],
+      ["A", "Porque tengo mucha hambre. ¿Qué vas a pedir?", "Because I'm very hungry. What are you going to order?"],
+      ["B", "Yo siempre pido el espagueti. ¿Y tú?", "I always order the spaghetti. And you?"],
+      ["A", "Una pizzita. Y pídenos un aperitivo, por favor.", "A little pizza. And order us an appetizer, please."],
+      ["B", "Claro. ¿Quieres vino tinto o una cerveza?", "Sure. Do you want red wine or a beer?"],
+      ["A", "No, gracias. Solo agua con gas.", "No, thanks. Just sparkling water."],
+      ["B", "Oye, ¿adónde fuiste en enero?", "Hey, where did you go in January?"],
+      ["A", "Fui a Guatemala con mi hermana.", "I went to Guatemala with my sister."],
+      ["B", "¡Qué padre! ¿Qué hicieron?", "How cool! What did you two do?"],
+      ["A", "Fuimos a un volcán. Yo traigo las fotos en mi mochila.", "We went to a volcano. I have the photos in my backpack."],
+      ["B", "¿Un volcán? ¿No es peligroso?", "A volcano? Isn't it dangerous?"],
+      ["A", "Un poco. Vimos una erupción pequeña y muchas cenizas.", "A little. We saw a small eruption and a lot of ashes."],
+      ["B", "¿En serio? ¿Y estaban a salvo?", "Seriously? And were you safe?"],
+      ["A", "Sí. El gobierno no deja a la gente ir muy cerca.", "Yes. The government doesn't let people go very close."],
+      ["B", "Qué bueno. Yo quiero ir en diciembre.", "That's good. I want to go in December."],
+      ["A", "¿En qué fecha? Hay un día feriado.", "On what date? There's a holiday."],
+      ["B", "No sé. Primero necesito ahorrar dinero.", "I don't know. First I need to save money."],
+      ["A", "Mira, el aeropuerto es pequeño, pero es fácil.", "Look, the airport is small, but it's easy."],
+      ["B", "Perfecto. ¿Y la gente habla despacio?", "Perfect. And do people speak slowly?"],
+      ["A", "La mayoría, sí. No hay problema.", "Most of them, yes. There's no problem."],
+      ["B", "Bueno. ¿Puedes traer el postrecito? Yo pago.", "Good. Can you bring the little dessert? I'll pay."],
+      ["A", "No, vamos a dividir la cuenta.", "No, we're going to split the bill."],
+      ["B", "Está bien. Pero el próximo año yo pago en Guatemala.", "All right. But next year I'll pay in Guatemala."]
+    ]
+  },
+  "outro": "That's it for this week. Nice work. Hasta la próxima."
+}
