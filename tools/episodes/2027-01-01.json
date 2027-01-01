@@ -1,0 +1,109 @@
+{
+  "title": "Spanish Review, January 1: Times of Day, Handy Words, Work, Life with a Dog, Travel Verbs, and Verbs That Change in the Middle",
+  "intro": "Welcome to your Spanish review for January first. Feliz Año Nuevo. There were no new lessons this week, so this whole episode is a review of older words. You'll hear the English, then a pause. Say the Spanish out loud, then listen to it twice. After that, a verb drill, a quick look back at an earlier lesson, and a conversation that uses what you've learned. Let's start.",
+  "sections": [
+    {"name": "Times of day.", "items": [
+      ["in the morning", "por la mañana"],
+      ["on weekends", "los fines de semana"],
+      ["after dinner", "después de cenar"],
+      ["before sleeping", "antes de dormir"]
+    ]},
+    {"name": "Handy little words.", "items": [
+      ["so, or then", "entonces"],
+      ["together", "juntos"],
+      ["more or less", "más o menos"],
+      ["next to", "al lado"],
+      ["with you", "contigo"]
+    ]},
+    {"name": "Two ways to say it.", "items": [
+      ["difficult. There are two ways to say it.", "difícil. O, complicado."],
+      ["easy. Two ways again.", "fácil. O, sencillo."],
+      ["cheaper", "más barato"],
+      ["strange", "extraño"]
+    ]},
+    {"name": "Work.", "items": [
+      ["a job. There are two ways to say it.", "el trabajo. O, el empleo."],
+      ["a company. Two ways again.", "la compañía. O, la empresa."],
+      ["full-time", "tiempo completo"],
+      ["part-time", "medio tiempo"]
+    ]},
+    {"name": "Life with a dog.", "items": [
+      ["I take care of Luna.", "Cuido a Luna."],
+      ["Who's going to take care of him?", "¿Quién lo va a cuidar?"],
+      ["He's always in my lap.", "Siempre está en mi regazo."],
+      ["He eats everything.", "Come todo."],
+      ["He wants to eat my food.", "Quiere comer de lo mío."]
+    ]},
+    {"name": "Travel verbs.", "items": [
+      ["to travel around", "recorrer"],
+      ["to stay at a hotel", "hospedarse"],
+      ["to fly", "volar"]
+    ]},
+    {"name": "A grammar moment. Verbs that change in the middle.", "items": [
+      ["I think. The e in the middle becomes i e.", "Pienso."],
+      ["We think. With we, nothing changes.", "Pensamos."],
+      ["I play. The u becomes u e.", "Juego."],
+      ["We play. No change again.", "Jugamos."],
+      ["I was an actor.", "Fui actor."],
+      ["I went to Mexico. Same word, fui, but with a place it means went.", "Fui a México."]
+    ]}
+  ],
+  "drills": [
+    {"name": "Verb drill. Pensar, to think. Present tense.", "items": [
+      ["I think", "yo pienso"],
+      ["you think", "tú piensas"],
+      ["he thinks", "él piensa"],
+      ["we think", "nosotros pensamos"],
+      ["they think", "ellos piensan"]
+    ]},
+    {"name": "Jugar, to play. Present tense.", "items": [
+      ["I play", "yo juego"],
+      ["you play", "tú juegas"],
+      ["she plays", "ella juega"],
+      ["we play", "nosotros jugamos"],
+      ["they play", "ellos juegan"]
+    ]},
+    {"name": "Ser, to be. Past tense.", "items": [
+      ["I was", "yo fui"],
+      ["you were", "tú fuiste"],
+      ["he was", "él fue"],
+      ["we were", "nosotros fuimos"],
+      ["they were", "ellos fueron"]
+    ]}
+  ],
+  "recap": {"name": "Now a quick look back at the Tijuana trip lesson.", "items": [
+    ["the border", "la frontera"],
+    ["It depends on traffic.", "Depende del tráfico."],
+    ["for no reason", "sin razón"]
+  ]},
+  "conversation": {
+    "intro": "Now, a conversation. It's New Year's Day, and Sofía and Diego are talking about their plans for the year. First you'll hear it slowly, with English after each line.",
+    "lines": [
+      ["A", "Feliz Año Nuevo, Diego. ¿Qué vas a hacer este año?", "Happy New Year, Diego. What are you going to do this year?"],
+      ["B", "Feliz Año Nuevo. Voy a buscar un empleo de tiempo completo.", "Happy New Year. I'm going to look for a full-time job."],
+      ["A", "¿Ya no te gusta tu trabajo?", "You don't like your job anymore?"],
+      ["B", "Me gusta, pero es de medio tiempo. Entonces necesito más dinero.", "I like it, but it's part-time. So I need more money."],
+      ["A", "¿Es difícil encontrar un empleo?", "Is it difficult to find a job?"],
+      ["B", "Más o menos. Pienso que no es fácil, pero no es muy complicado.", "More or less. I think it isn't easy, but it isn't very complicated."],
+      ["A", "Yo voy a viajar. Quiero recorrer México.", "I'm going to travel. I want to travel around Mexico."],
+      ["B", "¡Qué bien! ¿Vas a volar o vas a manejar?", "How nice! Are you going to fly or drive?"],
+      ["A", "Voy a volar. Es más barato.", "I'm going to fly. It's cheaper."],
+      ["B", "¿Y dónde vas a hospedarte?", "And where are you going to stay?"],
+      ["A", "En un hotel al lado de la playa.", "In a hotel next to the beach."],
+      ["B", "¿Y tu perro? ¿Quién lo va a cuidar?", "And your dog? Who's going to take care of him?"],
+      ["A", "Pienso que tú.", "I think you are."],
+      ["B", "¿Yo? Tu perro come todo.", "Me? Your dog eats everything."],
+      ["A", "Sí, y siempre quiere comer de lo mío.", "Yes, and he always wants to eat my food."],
+      ["B", "Está bien. Yo cuido a tu perro.", "All right. I'll take care of your dog."],
+      ["A", "Gracias. Es sencillo. Por la mañana juega en el parque.", "Thank you. It's simple. In the morning he plays at the park."],
+      ["B", "¿Y después de cenar?", "And after dinner?"],
+      ["A", "Después de cenar, siempre está en mi regazo.", "After dinner, he's always in my lap."],
+      ["B", "Entonces va a estar en mi regazo.", "So he's going to be in my lap."],
+      ["A", "Sí. Y antes de dormir, jugamos un poco.", "Yes. And before sleeping, we play a little."],
+      ["B", "Ayer fui a tu casa y jugamos dos horas.", "Yesterday I went to your house and we played for two hours."],
+      ["A", "¿Ves? Ya son amigos.", "See? You two are already friends."],
+      ["B", "Sí. Este año vamos a pasar mucho tiempo juntos.", "Yes. This year we're going to spend a lot of time together."]
+    ]
+  },
+  "outro": "That's it for this week. Nice work, and happy New Year. Hasta la próxima."
+}
